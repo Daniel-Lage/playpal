@@ -1,4 +1,3 @@
-
 import { LoaderCircle, Play, Shuffle } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,7 +6,7 @@ import { LikeButton } from "~/components/buttons/like-button";
 import { PlayButton } from "~/components/buttons/play-button";
 import { ShareButton } from "~/components/buttons/share-button";
 import { SpotifyLink } from "~/components/spotify-link";
-import { UserImage } from "~/components/user-image";
+import { UserImage } from "~/components/boundary/user-image";
 import type { PlaylistObject } from "~/models/playlist.model";
 import type { PlaylistTrack } from "~/models/track.model";
 import { likePlaylist } from "~/server/like-playlist";

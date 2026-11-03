@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { UserObject } from "~/models/user.model";
-import { UserImage } from "./user-image";
+import { UserImage } from "./boundary/user-image";
 import { FollowButton } from "./buttons/follow-button";
 
 export function UserView({

@@ -13,7 +13,7 @@ import { deletePost } from "~/server/delete-post";
 import { unlikePost } from "~/server/unlike-post";
 import { likePost } from "~/server/like-post";
 import { cn } from "~/lib/utils";
-import { UserImage } from "../user-image";
+import { UserImage } from "./user-image";
 import { ConfirmDialog } from "../confirm-dialog";
 import { MenuButton } from "../buttons/menu-button";
 import { ContentRenderer } from "../content-renderer";

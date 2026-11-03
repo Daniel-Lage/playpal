@@ -1,10 +1,9 @@
-
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { type IMetadata } from "~/models/post.model";
 
 import type { User } from "next-auth";
-import { UserImage } from "./user-image";
+import { UserImage } from "./boundary/user-image";
 import { ActionStatus } from "~/models/status.model";
 import { LinkButton } from "./buttons/link-button";
 import { type Content, EditorContent, useEditor } from "@tiptap/react";

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { UserImage } from "./user-image";
+import { UserImage } from "./boundary/user-image";
 import { SpotifyLink } from "./spotify-link";
 import type { PlaylistObject } from "~/models/playlist.model";
 

@@ -6,7 +6,7 @@ import { TabLinkButton } from "~/components/buttons/tab-link-button";
 import { ItemsView } from "~/components/items-view";
 import { PlaylistView } from "~/components/playlist-view";
 import { PostView } from "~/components/boundary/post-view";
-import { UserImage } from "~/components/user-image";
+import { UserImage } from "~/components/boundary/user-image";
 import { formatTimelapse } from "~/helpers/format-timelapse";
 import {
   type NotificationObject,

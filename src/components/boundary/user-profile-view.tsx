@@ -9,7 +9,7 @@ import { signIn, signOut } from "next-auth/react";
 import { Edit, LogOut, Trash } from "lucide-react";
 import { ShareButton } from "~/components/buttons/share-button";
 import { deleteUser } from "~/server/delete-user";
-import { UserImage } from "~/components/user-image";
+import { UserImage } from "~/components/boundary/user-image";
 import { useRouter } from "next/navigation";
 import { ConfirmDialog } from "~/components/confirm-dialog";
 import { MenuButton } from "~/components/buttons/menu-button";

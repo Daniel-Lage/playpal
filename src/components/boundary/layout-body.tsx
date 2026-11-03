@@ -16,7 +16,7 @@ import { usePathname } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
 import { NavButton } from "~/components/buttons/nav-button";
 import { PlaypalLogo } from "~/components/playpal-logo";
-import { UserImage } from "~/components/user-image";
+import { UserImage } from "~/components/boundary/user-image";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
 import { parseBooleanCookie } from "~/helpers/parse-cookie";
 import { stringifyBooleanCookie } from "~/helpers/stringify-cookie";

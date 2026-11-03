@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 import { updateName } from "~/server/update-name";
 import { updateImage } from "~/server/update-image";
 
-import { UserImage } from "~/components/user-image";
+import { UserImage } from "~/components/boundary/user-image";
 import { Input } from "~/components/ui/input";
 import { uploadFiles } from "~/helpers/uploadthing";
 import { ActionStatus } from "~/models/status.model";
