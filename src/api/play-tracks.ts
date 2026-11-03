@@ -75,41 +75,48 @@ export async function playTracks(
     return ActionStatus.Failure;
   }
 
+  const finished = [];
+
   for (const { track } of tracks) {
-    const addedToQueue = await fetch(
-      "https://api.spotify.com/v1/me/player/queue?" +
-        new URLSearchParams({
-          uri: track.uri,
-          device_id: deviceId,
-        }).toString(),
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${accessToken}`,
+    finished.push(
+      fetch(
+        "https://api.spotify.com/v1/me/player/queue?" +
+          new URLSearchParams({
+            uri: track.uri,
+            device_id: deviceId,
+          }).toString(),
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${accessToken}`,
+          },
         },
-      },
-    ).catch((e) => {
-      console.error(e);
-    });
+      )
+        .then(async (addedToQueue) => {
+          if (!addedToQueue.ok) {
+            const { error } = (await addedToQueue.json()) as ApiError;
 
-    if (addedToQueue) {
-      if (!addedToQueue.ok) {
-        const { error } = (await addedToQueue.json()) as ApiError;
+            console.error("Error: Could not add to queue: ");
+            console.error("Response: ", error);
+          } else {
+            counter += 1;
+            console.log(
+              `${counter} Added ${track.name}-${track?.artists?.[0]?.name ?? ""} to queue`,
+            );
+          }
+          return addedToQueue;
+        })
+        .catch((e) => {
+          console.error(e);
+        }),
+    );
 
-        console.error("Error: Could not add to queue: ");
-        console.error("Response: ", error);
-      } else {
-        counter += 1;
-        console.log(
-          `${counter} Added ${track.name}-${track?.artists?.[0]?.name ?? ""} to queue`,
-        );
-      }
-    }
-
-    const sleep = new Promise((resolve) => setTimeout(resolve, 3));
+    const sleep = new Promise((resolve) => setTimeout(resolve, 90));
 
     await sleep;
   }
+
+  await Promise.all(finished);
 
   return ActionStatus.Success;
 }
