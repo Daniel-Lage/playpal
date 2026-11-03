@@ -41,7 +41,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en" className={GeistSans.variable}>
-      <body className="flex h-screen w-svw flex-col-reverse overflow-hidden md:flex-row">
+      <body className="flex h-svh w-svw flex-col-reverse overflow-hidden md:flex-row">
         <LayoutBody
           sessionUser={session?.user}
           main={children}
