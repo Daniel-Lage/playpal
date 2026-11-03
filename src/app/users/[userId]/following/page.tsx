@@ -1,6 +1,6 @@
 import { getUsersFollowing } from "~/server/get-users-following";
 import type { UserObject } from "~/models/user.model";
-import { UserFeedView } from "~/components/views/user-feed-view";
+import { UserFeedView } from "~/components/boundary/user-feed-view";
 import { authOptions } from "~/lib/auth";
 import { getServerSession } from "next-auth";
 import type { Metadata } from "next";

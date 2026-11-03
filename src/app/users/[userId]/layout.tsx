@@ -1,9 +1,9 @@
 import { getServerSession } from "next-auth";
-import { UserProfileView } from "~/components/views/user-profile-view";
+import { UserProfileView } from "~/components/boundary/user-profile-view";
 import { authOptions } from "~/lib/auth";
 import { getUser } from "~/server/get-user";
 import { ErrorPage } from "~/components/error-page";
-import { ProfileTabs } from "~/components/profile-tabs";
+import { ProfileTabs } from "~/components/boundary/profile-tabs";
 
 export default async function UsersLayout({
   params,

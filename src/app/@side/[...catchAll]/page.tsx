@@ -1,6 +1,6 @@
 import { getServerSession } from "next-auth";
-import { SearchFormView } from "~/components/views/search-form-view";
-import { WhoToFollowCard } from "~/components/who-to-follow-card";
+import { SearchFormView } from "~/components/search-form-view";
+import { WhoToFollowCard } from "~/components/boundary/who-to-follow-card";
 import { authOptions } from "~/lib/auth";
 import { getUsers } from "~/server/get-users";
 

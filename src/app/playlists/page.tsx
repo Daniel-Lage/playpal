@@ -11,7 +11,7 @@ import {
   parsePlaylistsSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PlaylistFeedView } from "~/components/views/playlist-feed-view";
+import { PlaylistFeedView } from "~/components/boundary/playlist-feed-view";
 import { TabLinkButton } from "~/components/buttons/tab-link-button";
 
 export const dynamic = "force-dynamic";
@@ -33,9 +33,9 @@ export default async function PlaylistsPage() {
   const cookieStore = cookies();
   const following = session?.user.id
     ? [
-      ...(await getUsersFollowing(session.user.id)),
-      { followeeId: session.user.id },
-    ]
+        ...(await getUsersFollowing(session.user.id)),
+        { followeeId: session.user.id },
+      ]
     : undefined;
   const userIds = following?.map((value) => value.followeeId);
 

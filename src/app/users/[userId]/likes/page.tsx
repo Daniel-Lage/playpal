@@ -11,7 +11,7 @@ import {
   parsePostsSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PostFeedView } from "~/components/views/post-feed-view";
+import { PostFeedView } from "~/components/boundary/post-feed-view";
 import { TabLinkButton } from "~/components/buttons/tab-link-button";
 
 export async function generateMetadata({
@@ -40,7 +40,6 @@ export async function generateMetadata({
     },
   };
 }
-
 
 export default async function UsersLikesPage({
   params: { userId },

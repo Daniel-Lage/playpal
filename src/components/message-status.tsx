@@ -1,5 +1,5 @@
 import { ActionStatus } from "~/models/status.model";
-import { PopupType, PopupView } from "./views/popup-view";
+import { PopupType, PopupView } from "./popup-view";
 import { Check, X } from "lucide-react";
 
 export function StatusMessage({

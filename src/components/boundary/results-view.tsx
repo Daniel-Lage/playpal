@@ -2,10 +2,10 @@
 
 import type { PostObject } from "~/models/post.model";
 import type { UserObject } from "~/models/user.model";
-import { PostView } from "~/components/views/post-view";
-import { UserView } from "~/components/views/user-view";
+import { PostView } from "~/components/boundary/post-view";
+import { UserView } from "~/components/user-view";
 import { useEffect, useRef, useState } from "react";
-import { ItemsView } from "~/components/views/items-view";
+import { ItemsView } from "~/components/items-view";
 
 export function ResultsView({
   users: usersProp,

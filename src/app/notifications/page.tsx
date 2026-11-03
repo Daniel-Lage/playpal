@@ -4,7 +4,7 @@ import { authOptions } from "~/lib/auth";
 import { getNotifications } from "~/server/get-notifications";
 import { redirect } from "next/navigation";
 
-import { NotificationsView } from "~/components/views/notifications-view";
+import { NotificationsView } from "~/components/boundary/notifications-view";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {

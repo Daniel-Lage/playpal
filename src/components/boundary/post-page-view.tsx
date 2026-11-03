@@ -1,10 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ItemsView } from "~/components/views/items-view";
-import { PlaylistView } from "~/components/views/playlist-view";
+import { ItemsView } from "~/components/items-view";
+import { PlaylistView } from "~/components/playlist-view";
 import { PostCreator } from "~/components/post-creator";
-import { PostView } from "~/components/views/post-view";
+import { PostView } from "~/components/boundary/post-view";
 import { Sorter } from "~/components/sorter";
 import { useCookies } from "~/hooks/use-cookies";
 

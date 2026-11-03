@@ -12,7 +12,7 @@ import {
   parsePostsSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PostFeedView } from "~/components/views/post-feed-view";
+import { PostFeedView } from "~/components/boundary/post-feed-view";
 import { TabLinkButton } from "~/components/buttons/tab-link-button";
 import type { Metadata } from "next";
 import { getUser } from "~/server/get-user";

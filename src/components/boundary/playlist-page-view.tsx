@@ -10,7 +10,7 @@ import { signIn } from "next-auth/react";
 import { setFirstItem } from "~/helpers/set-first-item";
 import { ActionStatus } from "~/models/status.model";
 import type { SessionUser } from "~/models/user.model";
-import { PlayerView } from "~/components/views/player-view";
+import { PlayerView } from "~/components/player-view";
 import {
   type Device,
   type GetDevicesResponse,
@@ -21,7 +21,7 @@ import type { Paging } from "~/models/paging.model";
 import { parseBooleanCookie } from "~/helpers/parse-cookie";
 import { stringifyBooleanCookie } from "~/helpers/stringify-cookie";
 import { PlaylistContent } from "../playlist-content";
-import { PlaylistTracksView } from "./playlist-tracks-view";
+import { PlaylistTracksView } from "../playlist-tracks-view";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
 
 export function PlaylistPageView({

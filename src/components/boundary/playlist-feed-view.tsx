@@ -8,7 +8,7 @@ import {
   PlaylistsSortingColumnOptions,
 } from "~/models/playlist.model";
 import { Sorter } from "~/components/sorter";
-import { SearchView } from "~/components/views/search-view";
+import { SearchView } from "~/components/boundary/search-view";
 import Image from "next/image";
 import type { SessionUser } from "~/models/user.model";
 import Link from "next/link";
@@ -20,9 +20,9 @@ import {
   stringifyBooleanCookie,
   stringifyPlaylistsSortingColumnCookie,
 } from "~/helpers/stringify-cookie";
-import { ItemsView } from "./items-view";
+import { ItemsView } from "../items-view";
 import { SpotifyLink } from "../spotify-link";
-import { PlaylistView } from "./playlist-view";
+import { PlaylistView } from "../playlist-view";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
 
 export function PlaylistFeedView({

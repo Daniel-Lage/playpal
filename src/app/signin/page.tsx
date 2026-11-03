@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getServerSession } from "next-auth";
-import { SignInView } from "~/components/views/signin-view";
+import { SignInView } from "~/components/boundary/signin-view";
 import { authOptions } from "~/lib/auth";
 import { redirect } from "next/navigation";
 

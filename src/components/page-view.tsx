@@ -1,7 +1,6 @@
-"use client";
 
 import { useRef, useState } from "react";
-import { NavButton } from "../buttons/nav-button";
+import { NavButton } from "./buttons/nav-button";
 import { PanelRightClose, PanelRightOpen } from "lucide-react";
 import { cn } from "~/lib/utils";
 import { useCookies } from "~/hooks/use-cookies";

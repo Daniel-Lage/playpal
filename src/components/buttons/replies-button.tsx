@@ -1,4 +1,3 @@
-"use client";
 
 import { MessageSquare } from "lucide-react";
 import { IconButton } from "./icon-button";

@@ -1,5 +1,5 @@
 import type { ChangeEvent } from "react";
-import { SearchView } from "~/components/views/search-view";
+import { SearchView } from "~/components/boundary/search-view";
 import { Sorter } from "~/components/sorter";
 import {
   PlaylistsSortingColumn,

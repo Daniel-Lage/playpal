@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getServerSession } from "next-auth";
 import { authOptions } from "~/lib/auth";
 import { redirect } from "next/navigation";
-import { SetUpView } from "~/components/views/setup-view";
+import { SetUpView } from "~/components/boundary/setup-view";
 import { utapi } from "~/server/uploadthing";
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getPlaylist } from "~/server/get-playlist";
 import { ErrorPage } from "~/components/error-page";
-import { UserFeedView } from "~/components/views/user-feed-view";
+import { UserFeedView } from "~/components/boundary/user-feed-view";
 import type { UserObject } from "~/models/user.model";
 import { PlaylistDisplay } from "~/components/playlist-display";
 import { LinkButton } from "~/components/buttons/link-button";

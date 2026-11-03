@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useState } from "react";
-import { ItemsView } from "~/components/views/items-view";
+import { ItemsView } from "~/components/items-view";
 import { PostCreator } from "~/components/post-creator";
 import { Sorter } from "~/components/sorter";
 import { useCookies } from "~/hooks/use-cookies";

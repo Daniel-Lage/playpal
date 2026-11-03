@@ -1,4 +1,3 @@
-"use client";
 
 import { Copy, Share2 } from "lucide-react";
 

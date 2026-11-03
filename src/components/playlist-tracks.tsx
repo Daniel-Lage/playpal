@@ -1,5 +1,5 @@
-import { ItemsView } from "~/components/views/items-view";
-import { TrackView } from "~/components/views/track-view";
+import { ItemsView } from "~/components/items-view";
+import { TrackView } from "~/components/track-view";
 import type { PlaylistTrack } from "~/models/track.model";
 
 export function PlaylistTracks({

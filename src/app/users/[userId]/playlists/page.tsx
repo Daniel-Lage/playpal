@@ -8,7 +8,7 @@ import {
   parsePlaylistsSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PlaylistFeedView } from "~/components/views/playlist-feed-view";
+import { PlaylistFeedView } from "~/components/boundary/playlist-feed-view";
 import { TabLinkButton } from "~/components/buttons/tab-link-button";
 import { getUser } from "~/server/get-user";
 import type { Metadata } from "next";

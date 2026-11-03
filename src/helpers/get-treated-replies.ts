@@ -1,4 +1,3 @@
-"use client";
 import { type PostObject, PostsSortingColumn } from "~/models/post.model";
 
 export function getTreatedReplies(

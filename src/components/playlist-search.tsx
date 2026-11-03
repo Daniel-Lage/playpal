@@ -1,5 +1,5 @@
 import type { ChangeEvent } from "react";
-import { SearchView } from "~/components/views/search-view";
+import { SearchView } from "~/components/boundary/search-view";
 
 export function PlaylistSearch({
   filter,

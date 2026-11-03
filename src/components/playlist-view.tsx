@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { SpotifyLink } from "~/components/spotify-link";
 import type { PlaylistObject } from "~/models/playlist.model";
-import { LikeButton } from "../buttons/like-button";
+import { LikeButton } from "./buttons/like-button";
 import { unlikePlaylist } from "~/server/unlike-playlist";
 import { likePlaylist } from "~/server/like-playlist";
-import { ShareButton } from "../buttons/share-button";
+import { ShareButton } from "./buttons/share-button";
 import { cn } from "~/lib/utils";
-import { RepliesButton } from "../buttons/replies-button";
+import { RepliesButton } from "./buttons/replies-button";
 
 export function PlaylistView({
   playlist,

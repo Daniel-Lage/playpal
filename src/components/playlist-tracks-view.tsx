@@ -1,8 +1,7 @@
-"use client";
 import { useState } from "react";
 import { type PlaylistTrack } from "~/models/track.model";
-import { PlaylistSearch } from "../playlist-search";
-import { PlaylistTracks } from "../playlist-tracks";
+import { PlaylistSearch } from "./playlist-search";
+import { PlaylistTracks } from "./playlist-tracks";
 
 export function PlaylistTracksView({
   tracks,

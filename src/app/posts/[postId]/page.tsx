@@ -7,7 +7,7 @@ import { authOptions } from "~/lib/auth";
 import { type IMetadata } from "~/models/post.model";
 import { postPost } from "~/server/post-post";
 import { revalidatePath } from "next/cache";
-import { PostPageView } from "~/components/views/post-page-view";
+import { PostPageView } from "~/components/boundary/post-page-view";
 import { getReplies } from "~/server/get-replies";
 import { ActionStatus } from "~/models/status.model";
 import { ErrorPage } from "~/components/error-page";

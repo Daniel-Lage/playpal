@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getServerSession } from "next-auth";
-import { PostView } from "~/components/views/post-view";
-import { UserFeedView } from "~/components/views/user-feed-view";
+import { PostView } from "~/components/boundary/post-view";
+import { UserFeedView } from "~/components/boundary/user-feed-view";
 import { authOptions } from "~/lib/auth";
 import { generateTextExtensions } from "~/lib/generate-text-extensions";
 import type { UserObject } from "~/models/user.model";

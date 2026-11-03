@@ -1,5 +1,5 @@
 import type { UserObject } from "~/models/user.model";
-import { UserFeedView } from "~/components/views/user-feed-view";
+import { UserFeedView } from "~/components/boundary/user-feed-view";
 import { getUsersFollowers } from "~/server/get-users-followers";
 import { getServerSession } from "next-auth";
 import { authOptions } from "~/lib/auth";

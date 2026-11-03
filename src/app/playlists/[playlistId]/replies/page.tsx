@@ -13,7 +13,7 @@ import {
   parsePostsSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PlaylistRepliesView } from "~/components/views/playlist-replies-view";
+import { PlaylistRepliesView } from "~/components/boundary/playlist-replies-view";
 import { postPlaylistReply } from "~/server/post-playlist-reply";
 import type { IMetadata } from "~/models/post.model";
 import { PlaylistDisplay } from "~/components/playlist-display";

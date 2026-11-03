@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { getUser } from "~/server/get-user";
 import { authOptions } from "~/lib/auth";
 
-import { PostFeedView } from "~/components/views/post-feed-view";
+import { PostFeedView } from "~/components/boundary/post-feed-view";
 import { getPosts } from "~/server/get-posts";
 import {
   parseBooleanCookie,

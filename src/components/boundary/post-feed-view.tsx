@@ -7,12 +7,12 @@ import {
   PostsSortingColumn,
   PostsSortingColumnOptions,
 } from "~/models/post.model";
-import { PostView } from "~/components/views/post-view";
+import { PostView } from "~/components/boundary/post-view";
 import { useCookies } from "~/hooks/use-cookies";
 import { Sorter } from "~/components/sorter";
 import { PostCreator } from "~/components/post-creator";
 import { ActionStatus } from "~/models/status.model";
-import { ItemsView } from "~/components/views/items-view";
+import { ItemsView } from "~/components/items-view";
 import { cn } from "~/lib/utils";
 import type { SessionUser } from "~/models/user.model";
 import { StatusMessage } from "../message-status";

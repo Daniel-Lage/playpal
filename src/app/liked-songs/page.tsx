@@ -22,7 +22,7 @@ import {
   parseTracksSortingColumnCookie,
 } from "~/helpers/parse-cookie";
 import { getCookiePrefix } from "~/helpers/get-cookie-prefix";
-import { PlaylistPageView } from "~/components/views/playlist-page-view";
+import { PlaylistPageView } from "~/components/boundary/playlist-page-view";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {

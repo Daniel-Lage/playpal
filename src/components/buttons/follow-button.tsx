@@ -1,4 +1,3 @@
-"use client";
 
 import { signIn } from "next-auth/react";
 import { LinkButton } from "~/components/buttons/link-button";

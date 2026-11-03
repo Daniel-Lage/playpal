@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { PlaylistTrack } from "~/models/track.model";
-import { SpotifyLink } from "../spotify-link";
+import { SpotifyLink } from "./spotify-link";
 
 export function TrackView({
   track,

@@ -1,7 +1,7 @@
 "use client";
 
 import type { UserObject } from "~/models/user.model";
-import { UserView } from "./views/user-view";
+import { UserView } from "../user-view";
 import { useRef, useState } from "react";
 import { cn } from "~/lib/utils";
 import { ChevronDown, ChevronUp } from "lucide-react";

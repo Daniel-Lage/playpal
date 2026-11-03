@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { useState } from "react";
 import { TabLinkButton } from "~/components/buttons/tab-link-button";
-import { ItemsView } from "~/components/views/items-view";
-import { PlaylistView } from "~/components/views/playlist-view";
-import { PostView } from "~/components/views/post-view";
+import { ItemsView } from "~/components/items-view";
+import { PlaylistView } from "~/components/playlist-view";
+import { PostView } from "~/components/boundary/post-view";
 import { UserImage } from "~/components/user-image";
 import { formatTimelapse } from "~/helpers/format-timelapse";
 import {

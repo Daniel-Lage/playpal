@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { UserObject } from "~/models/user.model";
-import { UserImage } from "../user-image";
-import { FollowButton } from "../buttons/follow-button";
+import { UserImage } from "./user-image";
+import { FollowButton } from "./buttons/follow-button";
 
 export function UserView({
   user,
@@ -15,7 +15,7 @@ export function UserView({
       <UserImage size={48} image={user.image} name={user.name} />
       <Link
         href={`/users/${user.id}`}
-        className="flex-1 px-2 font-bold hover:underline overflow-hidden text-ellipsis whitespace-nowrap"
+        className="flex-1 overflow-hidden text-ellipsis whitespace-nowrap px-2 font-bold hover:underline"
       >
         {user?.name}
       </Link>

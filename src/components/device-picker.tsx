@@ -1,4 +1,3 @@
-"use client";
 
 import { BoomBox, Computer, Globe, Smartphone, X } from "lucide-react";
 

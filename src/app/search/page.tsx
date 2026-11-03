@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { getSearchResults } from "~/server/get-search-results";
-import { ResultsView } from "~/components/views/results-view";
+import { ResultsView } from "~/components/boundary/results-view";
 import { getServerSession } from "next-auth";
 import { authOptions } from "~/lib/auth";
-import { SearchFormView } from "~/components/views/search-form-view";
+import { SearchFormView } from "~/components/search-form-view";
 
 export async function generateMetadata({
   searchParams: { q },

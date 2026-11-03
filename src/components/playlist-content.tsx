@@ -1,4 +1,3 @@
-"use client";
 
 import { LoaderCircle, Play, Shuffle } from "lucide-react";
 import Image from "next/image";

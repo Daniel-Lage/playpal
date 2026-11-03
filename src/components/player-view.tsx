@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { PlayButton } from "../buttons/play-button";
+import { PlayButton } from "./buttons/play-button";
 import { Pause, Play } from "lucide-react";
 import { useEffect, useState } from "react";
 import { formatTime } from "~/helpers/format-time";
