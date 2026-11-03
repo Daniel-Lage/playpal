@@ -106,7 +106,7 @@ export async function playTracks(
       }
     }
 
-    const sleep = new Promise((resolve) => setTimeout(resolve, 10));
+    const sleep = new Promise((resolve) => setTimeout(resolve, 3));
 
     await sleep;
   }
