@@ -16,12 +16,13 @@ export async function playTracks(
   const firstTrack = tracks.shift();
 
   if (!firstTrack) {
-    console.error("Error: Tracks: ", tracks);
-    console.error("Error: Shuffled Tracks: ", tracks);
-
-    console.error("Empty Track Array");
+    console.error("Error: Empty Track Array");
+    console.error("Original Tracks: ", tracks);
+    console.error("Shuffled Tracks: ", tracks);
     return ActionStatus.Failure;
   }
+
+  let counter = 0;
 
   const addedToQueue = await fetch(
     "https://api.spotify.com/v1/me/player/queue?" +
@@ -40,12 +41,18 @@ export async function playTracks(
   if (!addedToQueue.ok) {
     const { error } = (await addedToQueue.json()) as ApiError;
 
-    console.error("Error: Response: ", error?.message);
+    console.error("Error: Could not add to queue.  ");
+    console.error("Response: ", error?.message);
 
     throw new Error(
       `Status: ${addedToQueue.statusText}; Description: ${error?.message};`,
     );
   }
+
+  counter += 1;
+  console.log(
+    `${counter} Added ${firstTrack.track.name}-${firstTrack.track?.artists?.[0]?.name ?? ""} to queue`,
+  );
 
   const skipped = await fetch(
     "https://api.spotify.com/v1/me/player/next?" +
@@ -63,12 +70,13 @@ export async function playTracks(
   if (!skipped.ok) {
     const { error } = (await skipped.json()) as ApiError;
 
-    console.error("Error: Response: ", error);
+    console.error("Error: Could not skip track:  ");
+    console.error("Response: ", error);
     return ActionStatus.Failure;
   }
 
   for (const { track } of tracks) {
-    await fetch(
+    const addedToQueue = await fetch(
       "https://api.spotify.com/v1/me/player/queue?" +
         new URLSearchParams({
           uri: track.uri,
@@ -83,6 +91,20 @@ export async function playTracks(
     ).catch((e) => {
       console.error(e);
     });
+
+    if (addedToQueue) {
+      if (!addedToQueue.ok) {
+        const { error } = (await addedToQueue.json()) as ApiError;
+
+        console.error("Error: Could not add to queue: ");
+        console.error("Response: ", error);
+      } else {
+        counter += 1;
+        console.log(
+          `${counter} Added ${track.name}-${track?.artists?.[0]?.name ?? ""} to queue`,
+        );
+      }
+    }
 
     const sleep = new Promise((resolve) => setTimeout(resolve, 10));
 
