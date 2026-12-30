@@ -19,7 +19,7 @@ export function WhoToFollowCard({
   return (
     <div
       className={cn(
-        "relative flex h-72 max-w-[16vw] flex-col overflow-hidden rounded-2xl border",
+        "relative flex h-72 flex-col overflow-hidden rounded-2xl border",
       )}
     >
       <div className="absolute top-0 flex h-12 w-full items-center justify-center bg-gradient-to-b from-sidebar via-sidebar to-transparent font-bold">
@@ -35,11 +35,7 @@ export function WhoToFollowCard({
           className="absolute bottom-0 flex h-16 w-full items-end justify-center bg-gradient-to-t from-sidebar to-transparent"
           href={"/users"}
         >
-
-          <div
-            className="relative text-left font-bold text-primary"
-
-          >
+          <div className="relative text-left font-bold text-primary">
             <ChevronDown />
           </div>
         </Link>
