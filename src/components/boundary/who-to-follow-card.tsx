@@ -2,9 +2,10 @@
 
 import type { UserObject } from "~/models/user.model";
 import { UserView } from "../user-view";
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { cn } from "~/lib/utils";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown } from "lucide-react";
+import Link from "next/link";
 
 export function WhoToFollowCard({
   users,
@@ -13,7 +14,6 @@ export function WhoToFollowCard({
   users: UserObject[];
   sessionUserId: string | undefined;
 }) {
-  const [showAll, setShowAll] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
   return (
@@ -25,34 +25,24 @@ export function WhoToFollowCard({
       <div className="absolute top-0 flex h-12 w-full items-center justify-center bg-gradient-to-b from-sidebar via-sidebar to-transparent font-bold">
         <div>Who to Follow</div>
       </div>
-      <div
-        className={cn("flex flex-col pt-8", showAll && "overflow-scroll")}
-        ref={cardRef}
-      >
+      <div className={cn("flex flex-col pt-8")} ref={cardRef}>
         {users?.map((user) => (
           <UserView user={user} key={user.id} sessionUserId={sessionUserId} />
         ))}
-        <button
-          className="relative self-center text-left font-bold text-primary"
-          onClick={() => {
-            cardRef.current?.scrollTo({ top: 0 });
-            setShowAll(false);
-          }}
-        >
-          <ChevronUp />
-        </button>
       </div>
-      {users.length > 4 && !showAll && (
-        <div className="absolute bottom-0 flex h-16 w-full items-end justify-center bg-gradient-to-t from-sidebar to-transparent">
-          <button
+      {users.length > 4 && (
+        <Link
+          className="absolute bottom-0 flex h-16 w-full items-end justify-center bg-gradient-to-t from-sidebar to-transparent"
+          href={"/users"}
+        >
+
+          <div
             className="relative text-left font-bold text-primary"
-            onClick={() => {
-              setShowAll(true);
-            }}
+
           >
             <ChevronDown />
-          </button>
-        </div>
+          </div>
+        </Link>
       )}
     </div>
   );
