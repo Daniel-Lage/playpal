@@ -69,7 +69,7 @@ export function PlaylistFeedView({
 
   return (
     <>
-      <div className="flex flex-col items-start gap-2 border-b bg-container p-2 md:flex-row md:items-center">
+      <div className="flex items-center gap-2 border-b bg-container p-2 md:items-center">
         <Sorter
           title="Sort by"
           onSelect={(value: string) =>

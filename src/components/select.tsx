@@ -1,4 +1,3 @@
-
 import * as React from "react";
 import { ArrowDownWideNarrow, ArrowUpNarrowWide, Circle } from "lucide-react";
 
@@ -41,7 +40,7 @@ export function Select({
         <Button
           role="combobox"
           aria-expanded={open}
-          className="w-40 justify-between"
+          className="justify-between"
         >
           {title}
         </Button>
