@@ -87,20 +87,20 @@ playpal
 
 ```
 playpal
-├── /home Y
+├── /home
 ├── /liked-songs
-├── /notifications Y
-├── /playlists Y
-│   ├── /[playlistId] Y
+├── /notifications
+├── /playlists
+│   ├── /[playlistId]
 │   ├── /[playlistId]/likes
 │   └── [playlistId]/replies
-├── /posts/[postId] Y
+├── /posts/[postId]
 │   └── /likes
 ├── /search
 ├── /setup
-├── /signin Y M
-├── /users Y
-│   └── /[userId] Y
+├── /signin
+├── /users
+│   └── /[userId]
 │       ├── /followers
 │       ├── /following
 │       ├── /likes
