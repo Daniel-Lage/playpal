@@ -135,7 +135,6 @@ SPOTIFY_CLIENT_ID=
 Spotify: código Basic (client ID e secret codificados), secret e ID do app
 
 ```
-
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=
 ```
@@ -143,7 +142,6 @@ NEXTAUTH_SECRET=
 URL local e segredo usado pelo NextAuth
 
 ```
-
 POSTGRES_DATABASE=
 POSTGRES_HOST=
 POSTGRES_PASSWORD=
@@ -157,7 +155,6 @@ POSTGRES_URL=
 PostgreSQL: a aplicação exige POSTGRES_URL; as outras são usadas por scripts/configurações do banco
 
 ```
-
 EMAIL_SERVER_USER=
 EMAIL_SERVER_PASSWORD=
 EMAIL_FROM=
@@ -166,7 +163,6 @@ EMAIL_FROM=
 E-mail de autenticação
 
 ```
-
 UPLOADTHING_TOKEN=
 UPLOADTHING_APP_ID=
 ```
@@ -174,7 +170,6 @@ UPLOADTHING_APP_ID=
 Upload de arquivos
 
 ```
-
 FALLBACK_REFRESH_TOKEN=
 ```
 
